@@ -1,4 +1,8 @@
-"""Write the 2 AM fridge excuse to /output/entry.txt."""
+"""Write the 2 AM fridge excuse (59 chars, 14 words) to /output/entry.txt.
+
+The fridge hid the snacks from its owner's 2 AM self, but the 11 PM
+self found them first -- a guilty appliance with a timeline problem.
+"""
 
 import os
 
